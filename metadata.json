@@ -1,0 +1,6 @@
+{
+  "name": "Dana Al Bahar Medical",
+  "description": "Premium respiratory and emergency medical equipment, hospital furniture, ambulance solutions, and conversions by Dana Al Bahar in Kuwait.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
